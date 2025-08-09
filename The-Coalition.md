@@ -1,6 +1,6 @@
 ## General Info & Lore - The Coalition
 
-The objective of this page is to disclose some lore and general details about the Coalition as a whole.
+The purpose of this page is to disclose some lore and general details about the Coalition as a whole.
 
 
 ## THE THREE SPECIES
